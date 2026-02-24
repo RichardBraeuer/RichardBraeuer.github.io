@@ -20,8 +20,8 @@ I have worked as a teaching assistant at the Tinbergen Institute in Amsterdam an
 
 Contact:
 
-Leibniz-Institut für Wirtschaftsforschung Halle (IWH)
-Kleine Märkerstraße 8 
-06108 Halle (Saale), Germany
-Telefon: +49 345 7753-853
-E-Mail: richard.braeuer@iwh-halle.de
+Leibniz Istitute for East and Southeast European Studies (IWH)
+Landshuter Str. 4
+93047 Regensburg, Germany
+Telefon: +49 941 94354-35
+E-Mail: braeuer@ios-regensburg.de

@@ -21,7 +21,7 @@ locale                   : "en-US"
 title                    : "Richard Bräuer"
 title_separator          : "-"
 name                     : &name "Richard Bräuer"
-description              : &description "Economist at IWH"
+description              : &description "Economist at IOS"
 url                      : https://RichardBraeuer.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/RichardBraeuer.github.io"
@@ -93,8 +93,8 @@ analytics:
 author:
   name             : "Richard Bräuer"
   avatar           : "foto-richard-braeuer.jpg"
-  bio              : "Economist at IWH, Department of Structural Change and Productivity"
-  location         : "Halle (Saale)"
+  bio              : "Economist at IOS, Department of Economics"
+  location         : "Regensburg"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.de/citations?user=pybwriEAAAAJ&hl=de&oi=ao"
